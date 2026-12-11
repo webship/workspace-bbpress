@@ -1,0 +1,12 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  "--run \"plugin list\"`.",
+  ".ddev.site/forums/, or with `--runtime docker|podman|kubernetes|lando|docksal` on that runtime, at the address the build prints; `--sample-content` adds the forums and topics the step pack's features name,",
+  "` says what the forums hold; with `--add-users`, `--cancel-users`, `--sample-content` or `--tidy` it changes them.",
+  "` sets up webship-js with the bbPress step pack and the WordPress pack it extends; `--run` runs the suite.",
+  "`bash cmd-bbpress-project.sh",
+  "`bash cmd-tools-bbpress-forums.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://",
+  "WP-CLI is the WordPress plugin's tool: `bash cmd-tools-wordpress-cli.sh"
+]

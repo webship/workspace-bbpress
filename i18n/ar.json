@@ -1,0 +1,13 @@
+{
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-content` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "--run \"plugin list\"`.": "--run \"plugin list\"`.",
+  ".ddev.site/forums/, or with `--runtime docker|podman|kubernetes|lando|docksal` on that runtime, at the address the build prints; `--sample-content` adds the forums and topics the step pack's features name,": ".ddev.site/forums/، أو مع `--runtime docker|podman|kubernetes|lando|docksal` على بيئة التشغيل تلك، على العنوان الذي يطبعه البناء؛ و`--sample-content` يضيف المنتديات والمواضيع التي تذكرها ميزات حزمة الخطوات،",
+  "` says what the forums hold; with `--add-users`, `--cancel-users`, `--sample-content` or `--tidy` it changes them.": "` يبيّن ما تحويه المنتديات؛ ومع `--add-users` أو `--cancel-users` أو `--sample-content` أو `--tidy` يغيّرها.",
+  "` sets up webship-js with the bbPress step pack and the WordPress pack it extends; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات bbPress وحزمة WordPress التي توسّعها؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-bbpress-project.sh": "`bash cmd-bbpress-project.sh",
+  "`bash cmd-tools-bbpress-forums.sh": "`bash cmd-tools-bbpress-forums.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "WP-CLI is the WordPress plugin's tool: `bash cmd-tools-wordpress-cli.sh": "WP-CLI هي أداة إضافة WordPress: `bash cmd-tools-wordpress-cli.sh",
+  "bbPress": "bbPress"
+}
