@@ -1,5 +1,9 @@
 # @webship.co/workspace-bbpress
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-bbpress) · [GitHub](https://github.com/webship/workspace-bbpress) · [Issues](https://github.com/webship/workspace-bbpress/issues) · [Releases](https://github.com/webship/workspace-bbpress/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/bbpress) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 bbPress for the [Webship Workspace](https://github.com/webship/workspace) dashboard, on top of its
 WordPress plugin ([`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress)):
 a builder that makes a real site with forums in a container — WordPress with the free bbPress plugin,
@@ -17,7 +21,7 @@ It is made from the reference platform plugin, `@webship.co/workspace-wordpress`
 the site is made by that plugin's builder, and WP-CLI is that plugin's tool
 (`cmd-tools-wordpress-cli.sh`).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -26,6 +30,8 @@ bash core/scripts/plugins.sh --activate bbpress --with-needs                    
 bash core/scripts/plugins.sh --install bbpress                                       # the builder, the tool, functions, args, AI items
 bash core/scripts/plugins.sh --configure bbpress                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require bbpress --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays. The WordPress plugin
@@ -111,7 +117,6 @@ writes the database settings, the builder writes none. A project of the same nam
 
 Nothing paid and no account anywhere: the free plugin from the plugin directory, the theme WordPress
 installs with, and content written by the forums' own functions.
-
 
 ### Runtimes
 
@@ -321,3 +326,18 @@ After changing a text a person reads, run `WORKSPACE_APP=<core>/core/workspace-a
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of bbPress (the build makes them with its own tools).
+
+| User | Role in bbPress | What they can do |
+| --- | --- | --- |
+| `administrator` | administrator + bbp_keymaster | The site and every forum setting |
+| `keymaster` | bbp_keymaster | Everything in the forums, their settings and tools |
+| `moderator` | bbp_moderator | Every topic and reply, hidden forums |
+| `participant` | bbp_participant | Creates topics and replies, private forums |
+| `spectator` | bbp_spectator | Reads public forums only |
+| `blocked` | bbp_blocked | No forum access (refusal cases) |
+
+Roles as bbPress documents them: https://codex.bbpress.org/getting-started/before-installing/bbpress-user-roles-and-capabilities/
